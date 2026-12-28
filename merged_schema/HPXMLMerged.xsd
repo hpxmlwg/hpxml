@@ -4754,7 +4754,7 @@
 												area.</xs:documentation>
 										</xs:annotation>
 									</xs:element>
-									<xs:element name="ConditionedFloorArea" type="SurfaceArea" minOccurs="0">
+									<xs:element name="ConditionedFloorArea" type="HPXMLDoubleGreaterThanOrEqualToZero" minOccurs="0">
 										<xs:annotation>
 											<xs:documentation>[sq.ft.] All finished space that is within the (insulated) conditioned space boundary (that is, within the insulated envelope), regardless
 												of HVAC configuration.</xs:documentation>
@@ -4766,21 +4766,21 @@
 										</xs:annotation>
 									</xs:element>
 									<xs:element name="NumberofStoriesAboveGrade" type="IntegerGreaterThanZero" minOccurs="0"/>
-									<xs:element minOccurs="0" name="CooledFloorArea" type="SurfaceArea">
+									<xs:element minOccurs="0" name="CooledFloorArea" type="HPXMLDoubleGreaterThanOrEqualToZero">
 										<xs:annotation>
 											<xs:documentation>[sq.ft.] The total area of all enclosed spaces measured to the internal face of the external walls. Included are areas of sloping surfaces
 												such as staircases, galleries, raked auditoria, and tiered terraces where the area taken is from the area on the plan. Excluded are areas that are not
 												enclosed such as open floors, covered ways and balconies.</xs:documentation>
 										</xs:annotation>
 									</xs:element>
-									<xs:element minOccurs="0" name="HeatedFloorArea" type="SurfaceArea">
+									<xs:element minOccurs="0" name="HeatedFloorArea" type="HPXMLDoubleGreaterThanOrEqualToZero">
 										<xs:annotation>
 											<xs:documentation>[sq.ft.] The total area of all enclosed spaces measured to the internal face of the external walls. Included are areas of sloping surfaces
 												such as staircases, galleries, raked auditoria, and tiered terraces where the area taken is from the area on the plan. Excluded are areas that are not
 												enclosed such as open floors, covered ways and balconies.</xs:documentation>
 										</xs:annotation>
 									</xs:element>
-									<xs:element minOccurs="0" name="UnconditionedFloorArea" type="SurfaceArea">
+									<xs:element minOccurs="0" name="UnconditionedFloorArea" type="HPXMLDoubleGreaterThanOrEqualToZero">
 										<xs:annotation>
 											<xs:documentation>[sq.ft.] An enclosed space within a building that does not meet the requirements of a conditioned space. Spaces that have no control over
 												thermal conditions but intentionally or unintentionally receive thermal energy from adjacent spaces are considered unconditioned spaces (such as an
@@ -4796,7 +4796,7 @@
 												building.</xs:documentation>
 										</xs:annotation>
 									</xs:element>
-									<xs:element name="ConditionedBuildingVolume" type="Volume" minOccurs="0">
+									<xs:element name="ConditionedBuildingVolume" type="HPXMLDoubleGreaterThanOrEqualToZero" minOccurs="0">
 										<xs:annotation>
 											<xs:documentation>[cu.ft.] Volume inside the building envelope of the conditioned spaces. This metric can be calculated as the volume of the building if
 												every space is conditioned or on a floor-by-floor basis. For spaces with vertical walls and horizontal ceilings and floors, this is calculated as the
